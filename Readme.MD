@@ -20,3 +20,4 @@ Open index.html in a browser with an internet connection.
 
 ## AI use
 I used Claude (AI) to help plan the project and write some of the code .
+The database setup is in database.sql (run it once in the Supabase SQL Editor).
